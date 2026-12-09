@@ -1,10 +1,7 @@
-
-
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
-
-# Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
-
-### AI Tools Required: 
+# Register no : 212225040480
+# Aim:
+To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
 
 # EXPERIMENT OVERVIEW
 
@@ -12,7 +9,7 @@ In this experiment, each student/team selects a genuine problem from their ongoi
 The same engineering problem is given to an AI system using different prompting techniques. Students then compare the responses based on relevance, accuracy, completeness, clarity, feasibility and usefulness.
 The purpose is not simply to obtain an AI-generated answer. Students must analyse how changing the prompting technique changes the quality of the solution.
 
-EXPERIMENT PROCEDURE
+# EXPERIMENT PROCEDURE
 Step 1 – Select the Engineering Problem
 Choose one genuine problem from the student's 3rd-year or final-year project.
 Step 2 – Write the Base Prompt
@@ -33,21 +30,10 @@ A table comparing ChatGPT's responses to naïve and basic prompts across all sce
 Analysis of how prompt clarity impacts the quality, accuracy, and depth of ChatGPT’s outputs.
 Summary of findings with insights on how to structure prompts for optimal results when using ChatGPT.
 
-#**STUDENT SUBMISSION FORMAT**
-Each student/team should submit:
-Project title and problem statement
-Selected engineering scenario
-Base prompt
-Minimum four improved prompts using different techniques
-AI-generated outputs
-Comparison/evaluation table
-Analysis and observations
-Final selected prompting technique
-Refined/final prompt
-Engineering validation
+# OUTPUT:
 
-**Conclusion**
+[Prompt eng Exp - 5.pdf](https://github.com/user-attachments/files/36104948/Prompt.eng.Exp.-.5.pdf)
 
-# OUTPUT
 
-# RESULT: The prompt for the above said problem executed successfully
+# RESULT: 
+The prompt for the above said problem executed successfully and recorded as a report and submitted above.
